@@ -1,12 +1,31 @@
-# React + Vite
+# To-Do List Application (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Description
+A simple task management application built with React that allows users to create, update, complete, and delete tasks. This project was built to practice core React concepts such as component structure, state management, and user interaction handling.
 
-Currently, two official plugins are available:
+## Tech Stack
+- React
+- JavaScript (ES6+)
+- HTML5
+- CSS3
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
+- Add new tasks
+- Edit existing tasks
+- Mark tasks as completed
+- Delete tasks
+- Responsive user interface
 
-## Expanding the ESLint configuration
+## What I Learned
+- Managing component state in React
+- Handling user input and form submission
+- Structuring reusable React components
+- Implementing basic CRUD functionality on the frontend
+- Improving UI responsiveness and usability
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting Started
+
+### Installation
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/anitaorji/todo-app-react.git
